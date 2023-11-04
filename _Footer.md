@@ -1,0 +1,2 @@
+Highly recommend for everyone to follow this [course](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)!<br>
+Course contents and code can be found [here](https://github.com/academind/react-complete-guide-code).
