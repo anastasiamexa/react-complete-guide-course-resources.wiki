@@ -1,0 +1,21 @@
+- [[Home]]
+- [[Creating a React project]]
+  - [Prerequisites](Creating-a-React-project#prerequisites)
+  - [Step 1: Create a New React Project](Creating-a-React-project#step-1-create-a-new-react-project)
+  - [Step 2: Navigate to Your Project Folder](Creating-a-React-project#step-2-navigate-to-your-project-folder)
+  - [Step 3: Start the Development Server](Creating-a-React-project#step-3-start-the-development-server)
+  - [Step 4: Edit Your React App](Creating-a-React-project#step-4-edit-your-react-app)
+  - [Step 5: Building and Deploying Your React App](Creating-a-React-project#step-5-building-and-deploying-your-react-app)
+  - [Additional Steps:](Creating-a-React-project#additional-steps)
+- [[Compilation and execution process]]
+- [[Components & File Extensions]]
+- [[React basics]]
+- [[Examples (Components and States)]]
+  - [Working with Components](Examples-(Components-and-States)#working-with-components)
+  - [Working with States](Examples-(Components-and-States)#working-with-states)
+    - [Example 1](Examples-(Components-and-States)#example-1)
+    - [Example 2](Examples-(Components-and-States)#example-2)
+- [[Using Fragments]]
+- [[Fowarding Props]]
+- [[Working with Multiple JSX Slots]]
+- [[Setting Component Types Dynamically]]
