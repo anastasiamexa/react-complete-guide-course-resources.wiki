@@ -6,7 +6,7 @@
   - [Step 3: Start the Development Server](Creating-a-React-project#step-3-start-the-development-server)
   - [Step 4: Edit Your React App](Creating-a-React-project#step-4-edit-your-react-app)
   - [Step 5: Building and Deploying Your React App](Creating-a-React-project#step-5-building-and-deploying-your-react-app)
-  - [Additional Steps:](Creating-a-React-project#additional-steps)
+  - [Additional Steps](Creating-a-React-project#additional-steps)
 - [[Compilation and execution process]]
 - [[Components & File Extensions]]
 - [[React basics]]
