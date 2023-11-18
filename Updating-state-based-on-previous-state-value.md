@@ -13,7 +13,7 @@ _**4. Functional Updates:**_ <br>
 To correctly update state based on the previous state value, React provides a functional form of setState. This form takes a function as an argument, which receives the previous state as an argument. This is especially useful when you need to perform state updates that rely on the current state. Using the functional form ensures that state updates occur predictably and in the correct order.
 
 Here's an example of using `setState`:
-```
+```jsx
 export default function CustomComponent() {
   const [isEditing, setIsEditing] = useState(false);
 
