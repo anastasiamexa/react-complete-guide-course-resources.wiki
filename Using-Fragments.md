@@ -5,7 +5,7 @@ _**1. Using <> and </> (Fragment Shorthand):**_
 Introduced in React 16.2, you can use empty angle brackets `<>` and `</>` as a shorthand for a React Fragment. This is also known as a "Fragment shorthand" or "empty tag."
 A React Fragment is a way to group multiple elements without adding an extra DOM element. It helps you avoid unnecessary wrapper elements in your component's output. <br>
 For example:
-```
+```jsx
 function MyComponent() {
   return (
     <>
@@ -21,7 +21,7 @@ _**2. Using \<Fragment\> and \<\/Fragment\>:**_
 You can also use the `<Fragment>` component to achieve the same result as the shorthand notation.
 The advantage of using `<Fragment>` is that it makes your code more explicit and readable, especially when you have more complex components. <br>
 For example:
-```
+```jsx
 import React from 'react';
 
 function MyComponent() {
@@ -39,7 +39,7 @@ _**3. Using \<div\> and \<\/div\>:**_
 If you need to wrap your elements in a container and want a full-fledged DOM element (a div in this case), you can use the `<div>` tags.
 This approach is useful when you need to style or manipulate the container element in some way. <br>
 For example:
-```
+```jsx
 function MyComponent() {
   return (
     <div>
