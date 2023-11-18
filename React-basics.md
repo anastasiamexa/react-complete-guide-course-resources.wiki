@@ -5,7 +5,7 @@ In React, everything revolves around components. A component is a self-contained
 
 * Create a Custom Component:<br>
 In your project directory, create a new file for your custom component. Let's call it `Greeting.js`. This component will receive a `name` prop and display a greeting message.
-```
+```jsx
 // Greeting.js
 import React from 'react';
 
@@ -21,7 +21,7 @@ export default Greeting;
 ```
 * Use the Custom Component:<br>
 Now, you can use the `Greeting` component in another component or your `App.js` file. In this example, we'll use it in `App.js`.
-```
+```jsx
 // App.js
 import React from 'react';
 import Greeting from './Greeting';
@@ -43,21 +43,21 @@ In the `App` component, we import the `Greeting` component and use it like an HT
 _**2. JSX (JavaScript XML):**_<br>
 JSX is a syntax extension for JavaScript that allows you to write HTML-like code within your JavaScript files. JSX makes it easy to define the structure of React components.<br>
 Example JSX code:
-```
+```jsx
 const element = <h1>Hello, React!</h1>;
 ```
 
 _**3. Rendering:**_<br>
 You can render a React component using the `ReactDOM.render()` method. This method takes a React component and attaches it to a DOM element in your HTML file.<br>
 Example rendering a component:
-```
+```jsx
 ReactDOM.render(<App />, document.getElementById('root'));
 ```
 
 _**4. Props (Properties):**_<br>
 Props are a way to pass data from a parent component to a child component. They are read-only and help make your components dynamic and reusable.<br>
 Example of using props:
-```
+```jsx
 function Welcome(props) {
   return <h1>Hello, {props.name}</h1>;
 }
@@ -71,7 +71,7 @@ State is a mechanism for managing and updating data within a component. Unlike p
 You can initialize state in a class component using the `this.state` object. In functional components, you can use the `useState` hook to manage state, it returns an array with 2 elements, the first is the **current state value**, the second is a **function** that allows us to update the state value.
 <br>
 Example using `useState`:
-```
+```jsx
 import React, {useState} from 'react';
 
 function App() {
@@ -92,7 +92,7 @@ function App() {
 export default App;
 ```
 and using anonymous arrow function:
-```
+```jsx
 import React, { useState } from 'react';
 
 function Counter() {
@@ -120,7 +120,7 @@ _**7. Hooks (Functional Components):**_<br>
 _**8. Conditional Rendering:**_<br>
 * React allows you to conditionally render components or content based on conditions using JavaScript expressions within JSX.
 * Example conditional rendering:
-```
+```jsx
 function Greeting(props) {
   if (props.isLoggedIn) {
     return <UserGreeting />;
@@ -133,7 +133,7 @@ function Greeting(props) {
 _**9. Event Handling:**_<br>
 * React components can respond to user interactions through event handling. You can attach event handlers to JSX elements to trigger functions when events like clicks, changes, or submissions occur.
 * Example event handling:
-```
+```jsx
 function ButtonExample() {
   function handleClick() {
     alert('Button clicked!');
