@@ -15,7 +15,7 @@ The entry point for your React application is typically a file named `index.js` 
 _**5. ReactDOM.render():**_<br>
 Within your `index.js` file, you'll find a call to `ReactDOM.render()`. This method takes your root React component and attaches it to a DOM element in your HTML file.<br>
 For example:
-```
+```jsx
 ReactDOM.render(<App />, document.getElementById('root'));
 ```
 
