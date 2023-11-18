@@ -16,6 +16,7 @@
     - [Example 1](Examples-(Components-and-States)#example-1)
     - [Example 2](Examples-(Components-and-States)#example-2)
 - [[Using Fragments]]
+- [[Setting Default Prop Values]]
 - [[Fowarding Props]]
 - [[Working with Multiple JSX Slots]]
 - [[Setting Component Types Dynamically]]
