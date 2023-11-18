@@ -1,7 +1,7 @@
 In React, _"Fowarding Props"_ refers to the practice of passing props received by a parent component down to a child component without explicitly specifying each prop. This is especially useful when you want to maintain a clean and consistent interface for your component and avoid manually re-declaring all the props in the child component. Forwarding props can be accomplished using the `...` spread operator.
 
 Here's an example to illustrate how forwarding props works in React:
-```
+```jsx
 function Section({ title, children, ...props }) {
   return (
     <section {...props}>
@@ -18,7 +18,7 @@ Let's break down the code and understand its functionality: <br>
 
 _**1. Function Component Definition:**_
 
-```
+```jsx
 function Section({ title, children, ...props }) {
   // ...
 }
@@ -27,7 +27,7 @@ function Section({ title, children, ...props }) {
 * It receives three props: `title`, `children`, and the rest of the `props`, which are collected into the props object using the spread operator (`...props`).
 
 _**2. Component Rendering:**_
-```
+```jsx
 return (
   <section {...props}>
     <h2>{title}</h2>
@@ -41,7 +41,7 @@ return (
 * It renders the `children` prop, which is a special prop in React that represents the content enclosed within the component when it is used. This is typically used to render the content within the `<Section>` component.
 
 Here's how you might use this `Section` component in another component or JSX:
-```
+```jsx
 import React from 'react';
 import Section from './Section';
 
