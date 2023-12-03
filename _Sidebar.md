@@ -24,5 +24,5 @@
 - [[JavaScript Data Types and Memory Storage]]
 - [[StrictMode Component]]
 - [[Using Ref]]
-  - [Example](Using Ref#example)
-  - [State vs Ref](Using Ref#state-vs-ref)
+  - [Example](Using-Ref#example)
+  - [State vs Ref](Using-Ref#state-vs-ref)
