@@ -16,8 +16,6 @@
     - [Example 1](Examples-(Components-and-States)#example-1)
     - [Example 2](Examples-(Components-and-States)#example-2)
 - [[Using Fragments]]
-- [[Forwarding Refs]]
-  - [Example](Forwarding-Refs#example)
 - [[Setting Default Prop Values]]
 - [[Fowarding Props]]
 - [[Working with Multiple JSX Slots]]
@@ -28,3 +26,5 @@
 - [[Using Ref]]
   - [Example](Using-Ref#example)
   - [State vs Ref](Using-Ref#state-vs-ref)
+- [[Forwarding Refs]]
+  - [Example](Forwarding-Refs#example)
