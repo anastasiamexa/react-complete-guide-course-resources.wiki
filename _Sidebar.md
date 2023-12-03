@@ -28,3 +28,4 @@
   - [State vs Ref](Using-Ref#state-vs-ref)
 - [[Forwarding Refs]]
   - [Example](Forwarding-Refs#example)
+  - [useImperativeHandle](Forwarding-Refs#useimperativehandle)
