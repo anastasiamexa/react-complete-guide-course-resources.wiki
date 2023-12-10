@@ -30,3 +30,8 @@
   - [Example](Forwarding-Refs#example)
   - [useImperativeHandle](Forwarding-Refs#useimperativehandle)
 - [[Context-API]]
+  - [Basics of Context API](Context-API#basics-of-context-api)
+  - [When to use Context](Context-API#when-to-use-context)
+  - [Pros of using Context](Context-API#pros-of-using-context)
+  - [useContext (React 16.3 and later)](Context-API#pros-of-using-context)
+  - [Example](Context-API#example)
