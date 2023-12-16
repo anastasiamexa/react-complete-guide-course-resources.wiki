@@ -74,13 +74,16 @@ export default Counter;
 In this example, the `counterReducer` function handles the logic for incrementing and decrementing the count. The `dispatch` function is used to trigger these actions from the component, and the `state` holds the current state of the counter.
 
 ## Benefits of useReducer:
-_**1. Complex State Logic:**_
+_**1. Complex State Logic:**_<br>
 `useReducer` is useful when state transitions become complex and involve multiple actions.
-_**2. Readability:**_
+
+_**2. Readability:**_<br>
 Reducers help separate state logic, making your code more readable and maintainable.
-_**3. Predictability:**_
+
+_**3. Predictability:**_<br>
 The pattern is similar to Redux, providing a predictable way to manage state changes.
-_**4. Performance:**_
+
+_**4. Performance:**_<br>
 In certain scenarios, using `useReducer` can lead to better performance compared to multiple useState calls.
 
 While `useReducer` is powerful, it might be overkill for simpler state management scenarios. In those cases, `useState` may be sufficient. The choice between `useReducer` and `useState` depends on the complexity and requirements of your component's state management.
