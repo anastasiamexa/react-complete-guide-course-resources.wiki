@@ -41,3 +41,8 @@
   - [Dispatching Actions](useReducer#dispatching-actions)
   - [Example Usage](useReducer#example-usage)
   - [Benefits of useReducer](useReducer#benefits-of-usereducer)
+- [[Side Effects]]
+  - [useEffect](Side-Effects#useeffect)
+  - [useCallback](Side-Effects#usecallback)
+  - [Combining useEffect and useCallback](Side-Effects#combining-useeffect-and-usecallback)
+  - [Independent Use of useCallback](Side-Effects#independent-use-of-usecallback)
