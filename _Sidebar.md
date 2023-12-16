@@ -35,3 +35,9 @@
   - [Pros of using Context](Context-API#pros-of-using-context)
   - [useContext (React 16.3 and later)](Context-API#pros-of-using-context)
   - [Example](Context-API#example)
+- [[useReducer]]
+  - [Syntax](useReducer#syntax)
+  - [Reducer Function](useReducer#reducer-function)
+  - [Dispatching Actions](useReducer#dispatching-actions)
+  - [Example Usage](useReducer#example-usage)
+  - [Benefits of useReducer](useReducer#benefits-of-usereducer)
