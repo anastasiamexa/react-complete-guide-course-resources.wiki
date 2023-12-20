@@ -1,4 +1,4 @@
-Memoization in React involves caching the results of expensive function calls and reusing the cached result when the same inputs occur again. This optimization technique is particularly useful when dealing with computationally expensive operations in React components, preventing unnecessary recalculations and rendering.
+[Memoization](https://www.syncfusion.com/blogs/post/what-is-memoization-in-react.aspx) in React involves caching the results of expensive function calls and reusing the cached result when the same inputs occur again. This optimization technique is particularly useful when dealing with computationally expensive operations in React components, preventing unnecessary recalculations and rendering.
 
 ## Benefits
 _**1. Performance Optimization:**_<br>
