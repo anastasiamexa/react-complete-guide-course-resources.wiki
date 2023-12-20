@@ -54,3 +54,7 @@
   - [Example](Memoization#example)
   - [When to Use memo](Memoization#when-to-use-memo)
   - [When Not to Use memo](Memoization#when-not-to-use-memo)
+  - [useMemo() Hook](Memoization#usememo-hook)
+  - [Example](Memoization#example-1)
+  - [memo() vs useMemo()](Memoization#memo-vs-usememo)
+  - [Combined Use](Memoization#combined-use)
