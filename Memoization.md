@@ -59,7 +59,7 @@ The default behavior of memo is to perform a shallow equality check on the props
 **3. Potential Overhead with Complex Props:**
 If your component receives complex props that are frequently changing, the overhead of the equality check might negate the benefits of memoization. In such cases, you might need to implement a custom memoization strategy.<br>
 
-## Example
+## Example memo()
 ```jsx
 import React from 'react';
 
@@ -134,7 +134,7 @@ _**When Not to Use useMemo:**_<br>
 * Avoid using useMemo for simple calculations or values that don't significantly impact performance.
 * If the computation is relatively cheap and the result doesn't change often, memoization might not provide a significant benefit.
 
-## Example
+## Example useMemo()
 ```jsx
 import React, { useState, useMemo } from 'react';
 
