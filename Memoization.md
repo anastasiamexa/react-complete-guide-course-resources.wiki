@@ -59,7 +59,7 @@ The default behavior of memo is to perform a shallow equality check on the props
 **3. Potential Overhead with Complex Props:**
 If your component receives complex props that are frequently changing, the overhead of the equality check might negate the benefits of memoization. In such cases, you might need to implement a custom memoization strategy.<br>
 
-## Example:
+## Example
 ```jsx
 import React from 'react';
 
@@ -76,11 +76,11 @@ const MyComponent = React.memo(({ prop1, prop2 }) => {
 ```
 In this example, `MyComponent` is memoized using `React.memo`. As long as the `prop1` and `prop2` values remain the same, the component won't re-render when parent components update.
 
-## When to Use memo:
+## When to Use memo
 * Use `memo` when you have functional components that receive props and you want to optimize performance by preventing unnecessary re-renders.
 * Use it on components that render based on props and don't depend on external state or context changes.
 
-## When Not to Use memo:
+## When Not to Use memo
 * If your component relies on external state or context that can change frequently, `memo` might not provide significant performance benefits.
 * Avoid using `memo` for components that need to re-render frequently or depend on frequently changing data.
 
