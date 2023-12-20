@@ -46,3 +46,11 @@
   - [useCallback](Side-Effects#usecallback)
   - [Combining useEffect and useCallback](Side-Effects#combining-useeffect-and-usecallback)
   - [Independent Use of useCallback](Side-Effects#independent-use-of-usecallback)
+- [[Memoization]]
+  - [Benefits](Memoization#benefits)
+  - [Drawbacks](Memoization#drawbacks)
+  - [Usage](Memoization#usage)
+  - [memo() Function](Memoization#memo-function)
+  - [Example](Memoization#example)
+  - [When to Use memo](Memoization#when-to-use-memo)
+  - [When Not to Use memo](Memoization#when-not-to-use-memo)
