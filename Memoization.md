@@ -85,3 +85,122 @@ In this example, `MyComponent` is memoized using `React.memo`. As long as the `p
 * Avoid using `memo` for components that need to re-render frequently or depend on frequently changing data.
 
 In summary, `memo` is a useful tool for optimizing functional components by preventing unnecessary re-renders when props haven't changed. However, it's essential to consider the nature of your components and the characteristics of your props to determine whether the benefits outweigh any potential drawbacks.
+
+# useMemo() Hook
+The `useMemo` hook in React is used to memoize the result of a computation. It is particularly useful when you have a computationally expensive function or calculation inside a component, and you want to memoize the result so that it doesn't get recalculated on every render. This can help improve the performance of your React components by avoiding unnecessary computations.
+
+_**Basic Syntax:**_
+```jsx
+const memoizedValue = useMemo(() => computeExpensiveValue(arg1, arg2), [arg1, arg2]);
+```
+* The first argument is a function that performs the expensive computation.
+* The second argument is an array of dependencies. The memoized value will only be recalculated if any of the dependencies change.
+
+_**Benefits of useMemo:**_<br>
+**1. Performance Optimization:**
+Helps optimize the performance of React components by preventing unnecessary recalculations.<br>
+
+**2. Avoids Wasted Render Cycles:**
+Ensures that the expensive computation is only performed when necessary, avoiding wasted render cycles.<br>
+
+**3. Dependency-Based Recalculation:**
+Allows you to specify dependencies, and the memoized value is recalculated only when those dependencies change.<br>
+
+_**Example Use Cases:**_<br>
+**1. Data Processing:**
+When processing large datasets or performing complex calculations based on props.<br>
+
+**2. Rendering Logic:**
+When generating dynamic content or JSX based on certain props.<br>
+
+**3. Function Composition:**
+When combining multiple functions or transformations in a way that can benefit from memoization.<br>
+
+_**Caveats and Considerations:**_<br>
+**1. Don't Overuse:**
+While `useMemo` is a powerful tool, it's important not to overuse it. Only memoize values that are genuinely expensive to compute.<br>
+
+**2. Use Wisely with Dependencies:**
+Be mindful of the dependencies array. If you include unnecessary dependencies or forget to include necessary ones, you may not get the expected behavior.<br>
+
+**3. Trade-offs:**
+Memoization involves a trade-off between memory usage (caching results) and performance (avoiding recalculations). Consider the specific needs of your application.<br>
+
+_**When to Use useMemo:**_<br>
+* Use `useMemo` when you have a computationally expensive calculation or function inside a component.
+* Use it when the result of the computation depends on specific dependencies, and you want to avoid unnecessary recalculations.
+
+_**When Not to Use useMemo:**_<br>
+* Avoid using useMemo for simple calculations or values that don't significantly impact performance.
+* If the computation is relatively cheap and the result doesn't change often, memoization might not provide a significant benefit.
+
+## Example
+```jsx
+import React, { useState, useMemo } from 'react';
+
+const ExpensiveComponent = ({ data }) => {
+  // Expensive computation based on data
+  const result = useMemo(() => {
+    console.log('Calculating result...');
+    // Simulating an expensive computation
+    let sum = 0;
+    for (let i = 0; i < data.length; i++) {
+      sum += data[i];
+    }
+    return sum;
+  }, [data]);
+
+  return (
+    <div>
+      <p>Result: {result}</p>
+    </div>
+  );
+};
+```
+In this example, the `useMemo` hook is used to memoize the result of an expensive computation based on the `data` prop. The `result` will only be recalculated if the `data` prop changes.
+
+# memo() vs useMemo()
+`useMemo` and `React.memo` (often referred to as just `memo`) in React serve different purposes, but they are both related to optimization. Let's explore the differences between `useMemo` and `memo`:
+
+_**1. Purpose:**_<br>
+* `useMemo` is a hook used to memoize the result of a computation. It is primarily used within functional components to memoize a value and avoid unnecessary re-computation.
+* `React.memo` is a higher-order component (HOC) used to memoize functional components. It prevents unnecessary re-renders of a functional component when its props remain the same.
+
+_**2. Use Case:**_<br>
+* Use useMemo when you want to memoize the result of a computation inside a functional component.
+* Use `React.memo` when you want to memoize an entire functional component to prevent unnecessary re-renders.
+
+_**3. Applicability:**_<br>
+* `useMemo` is typically used for optimizing calculations or values within a component.
+* `React.memo` is used for optimizing the rendering of a component itself.
+
+_**4. Usage Inside Components:**_<br>
+* `useMemo` is used within the body of a functional component to memoize a specific value.
+* `React.memo` wraps around the functional component itself.
+
+_**5. Dependencies:**_<br>
+* `useMemo` takes an array of dependencies as the second argument. The memoized value is recalculated only if the dependencies change.
+* `React.memo` automatically performs a shallow equality check on the component's props. If the props haven't changed, the component won't re-render.
+
+## Combined Use
+You can also use both `useMemo` and `React.memo` in conjunction to optimize both the computation of values and the rendering of components.
+For example:
+```jsx
+const MemoizedComponent = React.memo(({ prop1, prop2, data }) => {
+  const result = useMemo(() => {
+    // Expensive computation based on data
+    return performComputation(data);
+  }, [data]);
+
+  return (
+    <div>
+      <p>Result: {result}</p>
+      <p>{prop1}</p>
+      <p>{prop2}</p>
+    </div>
+  );
+});
+```
+In this example, `useMemo` is used to memoize the result of the computation, and `React.memo` is used to memoize the entire component.
+
+In summary, `useMemo` is for memoizing values within a component, while `React.memo` is for memoizing the rendering of the entire functional component. Depending on your use case, you might use one or both of these optimization techniques in your React applications.
