@@ -9,7 +9,7 @@
   - [Additional Steps](Creating-a-React-project#additional-steps)
 - [[Compilation and execution process]]
 - [[Components & File Extensions]]
-- [[React basics]]
+- [[React Basics]]
 - [[Examples (Components and States)]]
   - [Working with Components](Examples-(Components-and-States)#working-with-components)
   - [Working with States](Examples-(Components-and-States)#working-with-states)
@@ -63,4 +63,4 @@
   - [Class-Based Components](Functional-vs-Class‐Based-Components#class-based-components)
   - [Choosing Between Functional and Class Components](Functional-vs-Class‐Based-Components#choosing-between-functional-and-class-components)
 - [[Performing HTTP requests]]
-- [[Custom hooks]]
+- [[Custom Hooks]]
