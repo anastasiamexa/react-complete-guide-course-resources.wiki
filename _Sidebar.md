@@ -58,3 +58,7 @@
   - [Example useMemo()](Memoization#example-usememo)
   - [memo() vs useMemo()](Memoization#memo-vs-usememo)
   - [Combined Use](Memoization#combined-use)
+- [[Functional vs Class‐Based Components]]
+  - [Functional Components](Functional-vs-Class‐Based-Components#functional-components)
+  - [Class-Based Components](Functional-vs-Class‐Based-Components#class-based-components)
+  - [Choosing Between Functional and Class Components](Functional-vs-Class‐Based-Components#choosing-between-functional-and-class-components)
