@@ -61,5 +61,5 @@
 - [[Functional vs Class‐Based Components]]
   - [Functional Components](Functional-vs-Class‐Based-Components#functional-components)
   - [Class-Based Components](Functional-vs-Class‐Based-Components#class-based-components)
-    - [Choosing Between Functional and Class Components](Functional-vs-Class‐Based-Components#choosing-between-functional-and-class-components)
+  - [Choosing Between Functional and Class Components](Functional-vs-Class‐Based-Components#choosing-between-functional-and-class-components)
 - [[Performing HTTP requests]]
