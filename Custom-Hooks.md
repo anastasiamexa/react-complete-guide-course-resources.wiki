@@ -55,7 +55,7 @@ _**4. useEffect Hook:**_<br>
 * Regardless of success or failure, it sets `isFetching` back to `false` to indicate the end of the fetch operation.
 
 _**5. Return Statement:**_<br>
-The custom hook returns an object with the state variables `isFetching`, `fetchedData`, `setFetchedData` and `error`. Components using this hook can destructure these values directly.
+* The custom hook returns an object with the state variables `isFetching`, `fetchedData`, `setFetchedData` and `error`. Components using this hook can destructure these values directly.
 
 Example Usage:
 ```jsx
