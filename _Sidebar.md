@@ -64,3 +64,7 @@
   - [Choosing Between Functional and Class Components](Functional-vs-Class‐Based-Components#choosing-between-functional-and-class-components)
 - [[Performing HTTP requests]]
 - [[Custom Hooks]]
+- [[Form Submission and Validation]]
+  - [Submit using state and FormData](Form-Submission-and-Validation#submit-using-state-and-formdata)
+  - [Example](Form-Submission-and-Validation#example)
+  - [useInput() Custom Hook](Form-Submission-and-Validation#useinput-custom-hook)
