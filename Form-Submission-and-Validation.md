@@ -82,3 +82,121 @@ export default function Signup() {
   );
 }
 ```
+
+# useInput() Custom Hook
+The following example represents a login form component in React, and it utilizes a reusable custom hook named `useInput` for managing the state and validation of input fields. Let's break down the code and explain it step by step:
+```jsx
+// useInput.js
+import { useState } from 'react';
+
+export function useInput(defaultValue, validationFn) {
+  const [enteredValue, setEnteredValue] = useState(defaultValue);
+  const [didEdit, setDidEdit] = useState(false);
+  const valueIsValid = validationFn(enteredValue);
+
+  function handleInputChange(event) {
+    setEnteredValue(event.target.value);
+    setDidEdit(false);
+  }
+
+  function handleInputBlur() {
+    setDidEdit(true);
+  }
+
+  return {
+    value: enteredValue,
+    handleInputChange,
+    handleInputBlur,
+    hasError: didEdit && !valueIsValid
+  };
+}
+```
+Explanation:
+* `useInput` is a custom hook that takes an initial `defaultValue` and a `validationFn` function as parameters.
+* `enteredValue` state variable holds the current value of the input field.
+* `didEdit` state variable tracks whether the input has been edited (blurred) or not.
+* `valueIsValid` is a boolean indicating whether the current value is valid according to the provided validation function.
+* `handleInputChange` is a function that updates the `enteredValue` when the input value changes. It also resets the `didEdit` flag to `false`.
+* `handleInputBlur` is a function that sets the `didEdit` flag to `true` when the input field is blurred.
+* The hook returns an object with properties:
+  * `value`: the current value of the input.
+  * `handleInputChange`: a function to handle input changes.
+  * `handleInputBlur`: a function to handle input blur events.
+  * `hasError`: a boolean indicating whether the input has an error based on validation.
+
+Example of usage in a Login component:
+```jsx
+// Login.jsx
+import Input from './Input.jsx';
+import { isEmail, isNotEmpty, hasMinLength } from '../util/validation.js';
+import { useInput } from '../hooks/useInput.js';
+
+export default function Login() {
+  const {
+    value: emailValue,
+    handleInputChange: handleEmailChange,
+    handleInputBlur: handleEmailBlur,
+    hasError: emailHasError,
+  } = useInput('', (value) => isEmail(value) && isNotEmpty(value));
+
+  const {
+    value: passwordValue,
+    handleInputChange: handlePasswordChange,
+    handleInputBlur: handlePasswordBlur,
+    hasError: passwordHasError,
+  } = useInput('', (value) => hasMinLength(value, 6));
+
+  function handleSubmit(event) {
+    event.preventDefault();
+
+    if (emailHasError || passwordHasError) {
+      return;
+    }
+
+    console.log(emailValue, passwordValue);
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <h2>Login</h2>
+
+      <div className="control-row">
+        <Input
+          label="Email"
+          id="email"
+          type="email"
+          name="email"
+          onBlur={handleEmailBlur}
+          onChange={handleEmailChange}
+          value={emailValue}
+          error={emailHasError && 'Please enter a valid email!'}
+        />
+
+        <Input
+          label="Password"
+          id="password"
+          type="password"
+          name="password"
+          onChange={handlePasswordChange}
+          onBlur={handlePasswordBlur}
+          value={passwordValue}
+          error={passwordHasError && 'Please enter a valid password!'}
+        />
+      </div>
+
+      <p className="form-actions">
+        <button className="button button-flat">Reset</button>
+        <button className="button">Login</button>
+      </p>
+    </form>
+  );
+}
+```
+Explanation:
+* The `Login` component imports the `useInput` hook and validation functions from external sources.
+* Two instances of the `useInput` hook are used to manage the state and validation of the email and password input fields.
+* `handleSubmit` function is triggered on form submission. It checks if there are any validation errors before logging the email and password values to the console.
+* The component renders a form with email and password input fields, utilizing the `Input` component (which is assumed to handle rendering input fields consistently).
+* Validation errors are displayed beneath the respective input fields.
+
+In summary, this code illustrates a modular and reusable approach to handling input state and validation in a login form using a custom hook (`useInput`). The separation of concerns between the `Login` component and the `useInput` hook makes the code more maintainable and easy to understand.
