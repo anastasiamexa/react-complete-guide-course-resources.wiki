@@ -68,3 +68,5 @@
   - [Submit using state and FormData](Form-Submission-and-Validation#submit-using-state-and-formdata)
   - [Example](Form-Submission-and-Validation#example)
   - [useInput() Custom Hook](Form-Submission-and-Validation#useinput-custom-hook)
+- [[Redux]]
+  - [React Context vs Redux](Redux#react-context-vs-redux)
