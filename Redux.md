@@ -26,3 +26,57 @@ _**When to use Redux**_
 * When you want to take advantage of powerful dev tools and middleware.
 
 In some cases, you might even find applications using both React Context and Redux together, using React Context for simpler local state management and Redux for global and more complex state management. The choice between them often depends on the specific requirements and complexity of the project.
+
+# How Redux Works
+Redux is a state management library for JavaScript applications, and it is commonly used with React, although it can be used with any JavaScript framework or library. The core idea behind Redux is to maintain the state of your application in a single, centralized store and manage state changes in a predictable way.
+
+Here's a step-by-step explanation of how Redux works:
+
+_**1. Store:**_
+* **Single Source of Truth:** In Redux, the state of your entire application is stored in a single JavaScript object called the `store`. This is the "single source of truth" for your application's state.
+* **Immutable State:** The state within the store is immutable, meaning that you cannot directly modify it. Instead, you dispatch actions to describe state changes.
+
+_**2. Actions:**_
+* **Plain JavaScript Objects:** Actions are plain JavaScript objects that describe an intention to change the state. An action typically has a `type` property that specifies the type of action and may include additional data.
+
+  Example Action:
+  ```javascript
+  {
+    type: 'INCREMENT',
+    payload: 1
+  }
+  ```
+* **Dispatching Actions:** Actions are dispatched using the `dispatch` function provided by the Redux store. Dispatching an action is the way to trigger a state change.
+
+_**3. Reducers:**_
+* **Pure Functions:** Reducers are pure functions that specify how the application's state changes in response to an action. They take the current state and an action as arguments and return the new state.
+
+  Example Reducer:
+  ```javascript
+  const counterReducer = (state = 0, action) => {
+    switch (action.type) {
+      case 'INCREMENT':
+        return state + action.payload;
+      case 'DECREMENT':
+        return state - action.payload;
+      default:
+        return state;
+    }
+  };
+  ```
+* **Combining Reducers:** For larger applications, you can combine multiple reducers into one using `combineReducers` from the Redux library.
+
+_**4. Store Dispatch and Subscribe:**_
+* **Dispatching Actions:** To update the state, you dispatch actions to the store using the dispatch method.
+  ```javascript
+  store.dispatch({ type: 'INCREMENT', payload: 1 });
+  ```
+* **Subscribing to Store Changes:** Components can subscribe to the store to be notified whenever the state changes. This is usually done using the `subscribe` method or by using bindings like `react-redux` in a React application.
+
+_**5. Middleware:**_
+* **Enhancing Redux Functionality:** Middleware provides a way to extend the capabilities of Redux. It sits between the action being dispatched and the reducer, allowing you to perform additional logic, such as logging, handling asynchronous operations, etc.
+
+_**6. DevTools:**_
+* **Debugging Tools:** Redux comes with powerful developer tools, known as the Redux DevTools, which allow you to inspect the state, track actions, and even perform time-travel debugging.
+
+In summary, Redux works by maintaining the application state in a single store, changing that state only through dispatched actions, and updating the state based on the action using pure reducers. This centralized and predictable approach to state management helps in building maintainable, scalable, and easily debuggable applications.
