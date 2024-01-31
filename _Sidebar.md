@@ -70,3 +70,4 @@
   - [useInput() Custom Hook](Form-Submission-and-Validation#useinput-custom-hook)
 - [[Redux]]
   - [React Context vs Redux](Redux#react-context-vs-redux)
+  - [How Redux Works](Redux#how-redux-works)
