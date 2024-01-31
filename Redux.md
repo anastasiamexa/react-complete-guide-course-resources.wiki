@@ -79,4 +79,6 @@ _**5. Middleware:**_
 _**6. DevTools:**_
 * **Debugging Tools:** Redux comes with powerful developer tools, known as the Redux DevTools, which allow you to inspect the state, track actions, and even perform time-travel debugging.
 
+![image](https://github.com/anastasiamexa/react-complete-guide-course-resources/assets/46441177/d3c7c952-32a3-476c-937d-3e658a9cd743)
+
 In summary, Redux works by maintaining the application state in a single store, changing that state only through dispatched actions, and updating the state based on the action using pure reducers. This centralized and predictable approach to state management helps in building maintainable, scalable, and easily debuggable applications.
