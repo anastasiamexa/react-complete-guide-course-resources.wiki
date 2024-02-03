@@ -142,7 +142,7 @@ ReactDOM.render(
 );
 ```
 
-_4. Now, in your React component, let's say src/App.js, you can use Redux to manage the counter state:**_
+_**4. Now, in your React component, let's say src/App.js, you can use Redux to manage the counter state:**_
 ```jsx
 // src/App.js
 
