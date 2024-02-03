@@ -90,7 +90,7 @@ Redux Toolkit is an opinionated set of utility functions and tools aimed at maki
 
 Here's an example of using Redux Toolkit in a React application to manage a simple counter state:<br>
 _**1. Install @reduxjs/toolkit:**_
-```bash
+```console
 npm install @reduxjs/toolkit react-redux
 ```
 
