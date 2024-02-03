@@ -84,3 +84,86 @@ _**6. DevTools:**_
 
 
 In summary, Redux works by maintaining the application state in a single store, changing that state only through dispatched actions, and updating the state based on the action using pure reducers. This centralized and predictable approach to state management helps in building maintainable, scalable, and easily debuggable applications.
+
+# Redux Toolkit
+Redux Toolkit is an opinionated set of utility functions and tools aimed at making Redux development more efficient, concise, and less boilerplate-heavy. It encourages best practices and reduces the cognitive load associated with managing various aspects of Redux, making the development process more enjoyable and maintainable.
+
+Here's an example of using Redux Toolkit in a React application to manage a simple counter state:<br>
+_**1. Install @reduxjs/toolkit:**_
+```bash
+npm install @reduxjs/toolkit react-redux
+```
+
+_**2. Create a file, let's say src/redux/store.js:**_
+```jsx
+// src/redux/store.js
+
+import { configureStore, createSlice } from '@reduxjs/toolkit';
+
+// Create a slice
+const counterSlice = createSlice({
+  name: 'counter',
+  initialState: 0,
+  reducers: {
+    increment: (state, action) => state + action.payload,
+    decrement: (state, action) => state - action.payload,
+  },
+});
+
+// Export actions from the slice
+export const { increment, decrement } = counterSlice.actions;
+
+// Create a store using configureStore
+const store = configureStore({
+  reducer: {
+    counter: counterSlice.reducer,
+  },
+});
+
+export default store;
+```
+In this example, the counterSlice includes both the reducer logic and the actions. The configureStore function is then used to create the Redux store, incorporating the reducer from the slice.
+
+_**3. Integrate the store into your React app in src/index.js:**_
+```jsx
+// src/index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+import App from './App';
+import { Provider } from 'react-redux';
+import store from './redux/store';
+
+ReactDOM.render(
+  <Provider store={store}>
+    <App />
+  </Provider>,
+  document.getElementById('root')
+);
+```
+
+_4. Now, in your React component, let's say src/App.js, you can use Redux to manage the counter state:**_
+```jsx
+// src/App.js
+
+import React from 'react';
+import { useDispatch, useSelector } from 'react-redux';
+import { increment, decrement } from './redux/store';
+
+function App() {
+  const counter = useSelector((state) => state.counter);
+  const dispatch = useDispatch();
+
+  return (
+    <div>
+      <h1>Redux Counter</h1>
+      <p>Counter: {counter}</p>
+      <button onClick={() => dispatch(increment(1))}>Increment</button>
+      <button onClick={() => dispatch(decrement(1))}>Decrement</button>
+    </div>
+  );
+}
+
+export default App;
+```
+The [official Redux documentation](https://redux-toolkit.js.org/introduction/getting-started) is a comprehensive resource that covers all aspects of Redux, including Redux Toolkit. It provides in-depth explanations, examples, and best practices. 
