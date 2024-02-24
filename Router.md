@@ -7,6 +7,7 @@ npm install react-router-dom
 For complete setup and installation guide use the official [documentation](https://reactrouter.com/en/main/start/tutorial#setup).
 
 _**1. Adding a Router:**_
+
 First thing to do is create a [Browser Router](https://reactrouter.com/en/main/routers/create-browser-router) and configure our first route. This will enable client side routing for our web app.
 ```jsx
 import { RouterProvider, createBrowserRouter } from "react-router-dom";
@@ -39,6 +40,7 @@ const router = createBrowserRouter([
 ```
 
 _**2. Using the Router:**_
+
 In the `App` component that serves as the root component of the application, we add the `RouterProvider` which is provided by React Router to supply the router instance to the entire application.
 ```jsx
 function App() {
@@ -47,6 +49,7 @@ function App() {
 ```
 
 _**3. Redirecting:**_
+
 `Link` is a component provided by react-router-dom for declarative navigation around the application. It renders an anchor tag (`<a>`) with a specified destination to prop.
 Example:
 ```jsx
@@ -76,6 +79,7 @@ function Navigation() {
 ```
 
 _**4. Passing params:**_
+
 `useParams` is a hook provided by react-router-dom for accessing parameters in the URL. It returns an object containing key-value pairs of the URL parameters.
 Example:
 ```jsx
@@ -88,6 +92,7 @@ function UserProfile() {
 ```
 
 _**5. Handling Not Found Errors:**_
+
 Anytime your app throws an error while rendering, loading data, or performing data mutations, React Router will catch it and render an error screen. Let's make our own error page.
 Example:
 ```jsx
