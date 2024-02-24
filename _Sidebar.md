@@ -72,3 +72,4 @@
   - [React Context vs Redux](Redux#react-context-vs-redux)
   - [How Redux Works](Redux#how-redux-works)
   - [Redux Toolkit](Redux#redux-toolkit)
+- [[Router]]
