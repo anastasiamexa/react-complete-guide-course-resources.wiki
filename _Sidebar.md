@@ -75,3 +75,4 @@
 - [[Router]]
   - [Loader](Router#loader)
   - [useLoaderData() vs useRouteLoaderData()](Router#useloaderdata-vs-userouteloaderdata-hooks)
+  - [Action](Router#action)
