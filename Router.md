@@ -203,3 +203,30 @@ function MyNestedComponent() {
 }
 ```
 In summary, `useLoaderData()` is used within the route component itself to directly access the data fetched by the loader function for that specific route, while `useRouteLoaderData()` is used in nested components within the route hierarchy to access the data fetched by the loader function of the nearest parent route. Choose the appropriate hook based on whether you need to access the data directly within the route component or within nested components.
+
+## Action
+In React Router v6, the `action` property in a route object allows you to specify a function to be executed when the route is matched. This function can perform certain actions before rendering the component associated with the route. Let's break down how it works:
+
+* In route object when the URL matches this path, the associated component will be rendered. 
+* Additionally, the action property is defined with a function.
+```jsx
+{ 
+  path: "new", 
+  element: <NewEventPage />, 
+  action: newEventAction 
+}
+```
+The `newEventAction` function is defined elsewhere in your codebase and is associated with the route.
+```jsx
+function newEventAction() {
+  // Perform actions before rendering NewEventPage
+  // This function can execute any necessary logic, such as fetching data or updating state
+}
+```
+* The `newEventAction` function is invoked when the route is matched.
+* It can perform any necessary actions before rendering the associated component, such as fetching data from an API, updating local state, or executing other logic.
+* Once the action is completed, the associated component (`<NewEventPage />`) will be rendered.
+
+The action function allows you to execute custom logic before rendering a component, which can be useful for scenarios where you need to perform certain tasks before displaying content to the user. This might include data fetching, authentication checks, or any other initialization logic.
+
+In summary, the action property in a route object allows you to define a function to be executed before rendering the associated component. This provides a way to perform custom actions or initialization logic specific to a particular route in your application.
