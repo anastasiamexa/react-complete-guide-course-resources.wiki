@@ -74,4 +74,4 @@
   - [Redux Toolkit](Redux#redux-toolkit)
 - [[Router]]
   - [Loader](Router#loader)
-  - [useLoaderData() vs-useRouteLoaderData()](Router#useloaderdata-vs-userouteloaderdata-hooks)
+  - [useLoaderData() vs useRouteLoaderData()](Router#useloaderdata-vs-userouteloaderdata-hooks)
