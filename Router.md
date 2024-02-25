@@ -140,3 +140,66 @@ const router = createBrowserRouter([
 ```
 
 React Router simplifies routing in React applications by providing a declarative and intuitive way to manage navigation and views. With components like `<Link>`, `<NavLink>`, and hooks like `useParams`, you can create dynamic and flexible routing systems in your applications. Additionally, features like relative paths and nested layout routes allow for better organization and scalability in larger projects.
+
+## Loader
+In React Router v6, routes can have a `loader` function associated with them. This function is invoked when the route is matched, allowing you to perform asynchronous tasks such as fetching data before rendering the route's component. This is particularly useful in scenarios where you need to fetch data from an API or perform other asynchronous operations before rendering the component.
+
+The `loader` function should return a Promise that resolves to the data needed by the component. Once the Promise is resolved, the component associated with the route is rendered with the fetched data.<br>
+Here's an example of how you can define a route with a loader function:
+```jsx
+const router = createBrowserRouter([
+  {
+    path: "events",
+    element: <EventsRootLayout />,
+    children: [
+      {
+        index: true,
+        element: <EventsPage />,
+        loader: eventsLoader,
+      },
+      {
+        path: ":id",
+        id: 'event-detail',
+        loader: eventDetailLoader,
+        children: [
+          { index: true, element: <EventDetailPage /> },
+          { path: "edit", element: <EditEventPage /> },
+        ],
+      },
+      { path: "new", element: <NewEventPage /> },
+    ],
+  },
+```
+Overall, this configuration sets up the routes for managing events in your application, including listing events, viewing event details, editing events, and creating new events. It demonstrates how to nest routes and use dynamic segments in paths, as well as how to associate loader functions with specific routes for data loading.
+
+## useLoaderData() vs useRouteLoaderData() hooks
+In React Router v6, both `useLoaderData()` and `useRouteLoaderData()` are hooks provided by the library to access data fetched by the loader function in route components. However, they have slightly different use cases and behaviors:
+
+_**1. useLoaderData():**_
+* `useLoaderData()` is a hook provided by React Router v6 to access the data fetched by the loader function directly within the route component where it's used.
+* This hook is typically used within the route component that corresponds to the route with the loader function.
+* It returns the data fetched by the loader function for the current route.
+```jsx
+import { useLoaderData } from 'react-router-dom';
+
+function MyComponent() {
+  const data = useLoaderData();
+
+  // Use the fetched data here
+}
+```
+
+_**2. useRouteLoaderData():**_
+* `useRouteLoaderData()` is a hook provided by React Router v6 to access the data fetched by the loader function from any component within the route hierarchy.
+* This hook can be used in nested components within the route hierarchy to access the data fetched by the loader function of the parent route.
+* It traverses the route hierarchy upwards to find the nearest parent route with a loader function and returns its data.
+```jsx
+import { useRouteLoaderData } from 'react-router-dom';
+
+function MyNestedComponent() {
+  const data = useRouteLoaderData();
+
+  // Use the fetched data from the nearest parent route's loader function
+}
+```
+In summary, `useLoaderData()` is used within the route component itself to directly access the data fetched by the loader function for that specific route, while `useRouteLoaderData()` is used in nested components within the route hierarchy to access the data fetched by the loader function of the nearest parent route. Choose the appropriate hook based on whether you need to access the data directly within the route component or within nested components.
