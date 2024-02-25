@@ -73,3 +73,4 @@
   - [How Redux Works](Redux#how-redux-works)
   - [Redux Toolkit](Redux#redux-toolkit)
 - [[Router]]
+  - [Loader](Router#loader)
