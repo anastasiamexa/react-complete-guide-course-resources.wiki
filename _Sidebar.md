@@ -77,3 +77,4 @@
   - [useLoaderData() vs useRouteLoaderData()](Router#useloaderdata-vs-userouteloaderdata-hooks)
   - [Action](Router#action)
 - [[Lazy-Loading]]
+  - [Example with router](Lazy-Loading#example-with-router)
