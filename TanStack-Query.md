@@ -4,7 +4,7 @@ Here are some basics about TanStack Query along with examples:
 
 ## Installation
 First, you need to install TanStack Query and its dependencies. You can do this via the npm command:
-```bash
+```console
 npm install @tanstack/react-query
 ```
 ## Setting up a Query
