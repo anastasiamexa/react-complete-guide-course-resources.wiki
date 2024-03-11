@@ -78,3 +78,8 @@
   - [Action](Router#action)
 - [[Lazy-Loading]]
   - [Example with router](Lazy-Loading#example-with-router)
+- [[TanStack Query]]
+  - [Installation](TanStack-Query#installation)
+  - [Setting up a Query](TanStack-Query#setting-up-a-query)
+  - [Caching and Invalidation](TanStack-Query#caching-and-invalidation)
+  - [Pagination and Infinite Loading](TanStack-Query#pagination-and-infinite-loading)
