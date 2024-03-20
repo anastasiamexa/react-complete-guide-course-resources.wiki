@@ -83,3 +83,6 @@
   - [Setting up a Query](TanStack-Query#setting-up-a-query)
   - [Caching and Invalidation](TanStack-Query#caching-and-invalidation)
   - [Pagination and Infinite Loading](TanStack-Query#pagination-and-infinite-loading)
+- [[Next.js]]
+  - [Backend or Frontend](Next.js#backend-or-frontend)
+  - [Server-Side vs Client-Side Components](Next.js#server-side-vs-client-side-components)
