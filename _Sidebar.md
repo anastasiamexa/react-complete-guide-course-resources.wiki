@@ -86,3 +86,7 @@
 - [[Next.js]]
   - [Backend or Frontend](Next.js#backend-or-frontend)
   - [Server-Side vs Client-Side Components](Next.js#server-side-vs-client-side-components)
+- [[TypeSript]]
+  - [Basics](TypeSript#basics)
+  - [React with TypeScript](TypeSript#react-with-typescript)
+  - [Example](TypeSript#example)
